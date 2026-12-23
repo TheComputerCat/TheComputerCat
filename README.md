@@ -14,7 +14,7 @@ Currently captivated by: systems programming, infrastructure, and AI/ML internal
 
 📫 Reach me:
 - **jusanchez@unal.edu.co**
-      - **contact@jusanchez.dev**, C92D C995 A5CE 67D3 26F0 044E B319 9875 7EAC F028
+- **contact@jusanchez.dev**, C92D C995 A5CE 67D3 26F0 044E B319 9875 7EAC F028
 - [LinkedIn](https://www.linkedin.com/in/juan-sanchezo/)
 - [jusanchez.dev](http://jusanchez.dev/)
 
